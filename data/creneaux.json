@@ -1,0 +1,4482 @@
+[
+  {
+    "id": 1,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 2,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 3,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 4,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 5,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 6,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 7,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 8,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 9,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 10,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 11,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 12,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 13,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 14,
+    "equipement_id": 1,
+    "date": "2026-12-14",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 15,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 16,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 17,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 18,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 19,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 20,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 21,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 22,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 23,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 24,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 25,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 26,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 27,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 28,
+    "equipement_id": 1,
+    "date": "2026-12-15",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 29,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 30,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 31,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 32,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 33,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 34,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 35,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 36,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 37,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 38,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 39,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 40,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 41,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 42,
+    "equipement_id": 1,
+    "date": "2026-12-16",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 43,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 44,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 45,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 46,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 47,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 48,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 49,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 50,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 51,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 52,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 53,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 54,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 55,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 56,
+    "equipement_id": 1,
+    "date": "2026-12-17",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 57,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 58,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 59,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 60,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 61,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 62,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 63,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 64,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 65,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 66,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 67,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 68,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 69,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 70,
+    "equipement_id": 1,
+    "date": "2026-12-18",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 71,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 72,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 73,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 74,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 75,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 76,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 77,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 78,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 79,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 80,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 81,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 82,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 83,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 84,
+    "equipement_id": 1,
+    "date": "2026-12-19",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 85,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 86,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 87,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 88,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 89,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 90,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 91,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 92,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 93,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 94,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 95,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 96,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 97,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 98,
+    "equipement_id": 1,
+    "date": "2026-12-20",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 99,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 100,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 101,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 102,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 103,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 104,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 105,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 106,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 107,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 108,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 109,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 110,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 111,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 112,
+    "equipement_id": 2,
+    "date": "2026-12-14",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 113,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 114,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 115,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 116,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 117,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 118,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 119,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 120,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 121,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 122,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 123,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 124,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 125,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 126,
+    "equipement_id": 2,
+    "date": "2026-12-15",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 127,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 128,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 129,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 130,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 131,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 132,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 133,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 134,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 135,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 136,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 137,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 138,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 139,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 140,
+    "equipement_id": 2,
+    "date": "2026-12-16",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 141,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 142,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 143,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 144,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 145,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 146,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 147,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 148,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 149,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 150,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 151,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 152,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 153,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 154,
+    "equipement_id": 2,
+    "date": "2026-12-17",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 155,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 156,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 157,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 158,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 159,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 160,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 161,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 162,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 163,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 164,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 165,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 166,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 167,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 168,
+    "equipement_id": 2,
+    "date": "2026-12-18",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 169,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 170,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 171,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 172,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 173,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 174,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 175,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 176,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 177,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 178,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 179,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 180,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 181,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 182,
+    "equipement_id": 2,
+    "date": "2026-12-19",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 183,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 184,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 185,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 186,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 187,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 188,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 189,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 190,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 191,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 192,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 193,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 194,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 195,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 196,
+    "equipement_id": 2,
+    "date": "2026-12-20",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 197,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 198,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 199,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 200,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 201,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 202,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 203,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 204,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 205,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 206,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 207,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 208,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 209,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 210,
+    "equipement_id": 3,
+    "date": "2026-12-14",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 211,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 212,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 213,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 214,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 215,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 216,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 217,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 218,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 219,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 220,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 221,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 222,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 223,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 224,
+    "equipement_id": 3,
+    "date": "2026-12-15",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 225,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 226,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 227,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 228,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 229,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 230,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 231,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 232,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 233,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 234,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 235,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 236,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 237,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 238,
+    "equipement_id": 3,
+    "date": "2026-12-16",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 239,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 240,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 241,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 242,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 243,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 244,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 245,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 246,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 247,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 248,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 249,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 250,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 251,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 252,
+    "equipement_id": 3,
+    "date": "2026-12-17",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 253,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 254,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 255,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 256,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 257,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 258,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 259,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 260,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 261,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 262,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 263,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 264,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 265,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 266,
+    "equipement_id": 3,
+    "date": "2026-12-18",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 267,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 268,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 269,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 270,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 271,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 272,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 273,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 274,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 275,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 276,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 277,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 278,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 279,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 280,
+    "equipement_id": 3,
+    "date": "2026-12-19",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 281,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 282,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 283,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 284,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 285,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 286,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 287,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 288,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 289,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 290,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 291,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 292,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 293,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 294,
+    "equipement_id": 3,
+    "date": "2026-12-20",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 295,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 296,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 297,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 298,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 299,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 300,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 301,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 302,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 303,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 304,
+    "equipement_id": 4,
+    "date": "2026-12-14",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 305,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 306,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 307,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 308,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 309,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 310,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 311,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 312,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 313,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 314,
+    "equipement_id": 4,
+    "date": "2026-12-15",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 315,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 316,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 317,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 318,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 319,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 320,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 321,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 322,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 323,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 324,
+    "equipement_id": 4,
+    "date": "2026-12-16",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 325,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 326,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 327,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 328,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 329,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 330,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 331,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 332,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 333,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 334,
+    "equipement_id": 4,
+    "date": "2026-12-17",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 335,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 336,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 337,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 338,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 339,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 340,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 341,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 342,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 343,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 344,
+    "equipement_id": 4,
+    "date": "2026-12-18",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 345,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 346,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 347,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 348,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 349,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 350,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 351,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 352,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 353,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 354,
+    "equipement_id": 4,
+    "date": "2026-12-19",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 355,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 356,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 357,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 358,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 359,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 360,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 361,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 362,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 363,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 364,
+    "equipement_id": 4,
+    "date": "2026-12-20",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 365,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 366,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 367,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 368,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 369,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 370,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 371,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 372,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 373,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 374,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 375,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 376,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 377,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 378,
+    "equipement_id": 5,
+    "date": "2026-12-14",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 379,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 380,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 381,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 382,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 383,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 384,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 385,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 386,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 387,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 388,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 389,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 390,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 391,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 392,
+    "equipement_id": 5,
+    "date": "2026-12-15",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 393,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 394,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 395,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 396,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 397,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 398,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 399,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 400,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 401,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 402,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 403,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 404,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 405,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 406,
+    "equipement_id": 5,
+    "date": "2026-12-16",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 407,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 408,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 409,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 410,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 411,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 412,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 413,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 414,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 415,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 416,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 417,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 418,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 419,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 420,
+    "equipement_id": 5,
+    "date": "2026-12-17",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 421,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 422,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 423,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 424,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 425,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 426,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 427,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 428,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 429,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 430,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 431,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 432,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 433,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 434,
+    "equipement_id": 5,
+    "date": "2026-12-18",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 435,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 436,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 437,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 438,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 439,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 440,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 441,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 442,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 443,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 444,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 445,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 446,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 447,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 448,
+    "equipement_id": 5,
+    "date": "2026-12-19",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 449,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 450,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 451,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 452,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 453,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 454,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 455,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 456,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 457,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 458,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 459,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 460,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 461,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 462,
+    "equipement_id": 5,
+    "date": "2026-12-20",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 463,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 464,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 465,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 466,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 467,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 468,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 469,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 470,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 471,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 472,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 473,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 474,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 475,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 476,
+    "equipement_id": 6,
+    "date": "2026-12-14",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 477,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 478,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 479,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 480,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 481,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 482,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 483,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 484,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 485,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 486,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 487,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 488,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 489,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 490,
+    "equipement_id": 6,
+    "date": "2026-12-15",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 491,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 492,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 493,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 494,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 495,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 496,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 497,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 498,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 499,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 500,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 501,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 502,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 503,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 504,
+    "equipement_id": 6,
+    "date": "2026-12-16",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 505,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 506,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 507,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 508,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 509,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 510,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 511,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 512,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 513,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 514,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 515,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 516,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 517,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 518,
+    "equipement_id": 6,
+    "date": "2026-12-17",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 519,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 520,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 521,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 522,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 523,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "libre"
+  },
+  {
+    "id": 524,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 525,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "libre"
+  },
+  {
+    "id": 526,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 527,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 528,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "libre"
+  },
+  {
+    "id": 529,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 530,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 531,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "libre"
+  },
+  {
+    "id": 532,
+    "equipement_id": 6,
+    "date": "2026-12-18",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 533,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "libre"
+  },
+  {
+    "id": 534,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "libre"
+  },
+  {
+    "id": 535,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 536,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 537,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 538,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 539,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 540,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "libre"
+  },
+  {
+    "id": 541,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "libre"
+  },
+  {
+    "id": 542,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 543,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "libre"
+  },
+  {
+    "id": 544,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 545,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 546,
+    "equipement_id": 6,
+    "date": "2026-12-19",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  },
+  {
+    "id": 547,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "08:00",
+    "heure_fin": "09:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 548,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "09:00",
+    "heure_fin": "10:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 549,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "10:00",
+    "heure_fin": "11:00",
+    "etat": "libre"
+  },
+  {
+    "id": 550,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "11:00",
+    "heure_fin": "12:00",
+    "etat": "libre"
+  },
+  {
+    "id": 551,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "12:00",
+    "heure_fin": "13:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 552,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "13:00",
+    "heure_fin": "14:00",
+    "etat": "libre"
+  },
+  {
+    "id": 553,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "14:00",
+    "heure_fin": "15:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 554,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "15:00",
+    "heure_fin": "16:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 555,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "16:00",
+    "heure_fin": "17:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 556,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "17:00",
+    "heure_fin": "18:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 557,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "18:00",
+    "heure_fin": "19:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 558,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "19:00",
+    "heure_fin": "20:00",
+    "etat": "libre"
+  },
+  {
+    "id": 559,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "20:00",
+    "heure_fin": "21:00",
+    "etat": "reserve"
+  },
+  {
+    "id": 560,
+    "equipement_id": 6,
+    "date": "2026-12-20",
+    "heure_debut": "21:00",
+    "heure_fin": "22:00",
+    "etat": "libre"
+  }
+]

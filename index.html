@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <!-- Gestion des caractères spéciaux et des accents -->
+    <meta charset="UTF-8">
+
+    <!-- Adaptation de la page aux écrans mobiles -->
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SportRéserve</title>
+
+    <!-- Chargement de notre feuille de style -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- defer permet d'attendre que le HTML soit analysé -->
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- En-tête du site -->
+    <header>
+        <h1>SportRéserve</h1>
+        <p>Service de réservation sportive</p>
+    </header>
+
+    <main>
+
+        <!-- Présentation du service -->
+        <section>
+            <h2>Réservez votre équipement sportif</h2>
+
+            <p>
+                Consultez les disponibilités et réservez
+                votre créneau.
+            </p>
+        </section>
+
+        <!-- Filtre des équipements -->
+        <section>
+
+            <h2>Nos équipements</h2>
+
+            <!-- Le label améliore l'accessibilité -->
+            <label for="filtre-type">
+                Type d'équipement
+            </label>
+
+            <select id="filtre-type">
+                <option value="tous">Tous les équipements</option>
+                <option value="gymnase">Gymnase</option>
+                <option value="foot à 5">Foot à 5</option>
+                <option value="tennis">Tennis</option>
+            </select>
+
+            <!-- Affichage des erreurs de chargement -->
+            <p id="message-erreur" role="alert"></p>
+
+            <!-- JavaScript ajoutera les cartes ici -->
+            <div id="liste-equipements"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>2026 SportRéserve - Service des sports</p>
+    </footer>
+
+</body>
+</html>

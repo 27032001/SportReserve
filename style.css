@@ -1,0 +1,284 @@
+/* ==========================================
+   1. VARIABLES CSS
+   Elles permettent de centraliser les couleurs.
+   Si je change une couleur ici, elle change
+   partout où cette variable est utilisée.
+========================================== */
+
+:root {
+    --bleu: #102a43;
+    --vert: #087f5b;
+    --vert-fonce: #066448;
+    --fond: #f3f6f9;
+    --blanc: #ffffff;
+    --texte: #243b53;
+    --bordure: #d9e2ec;
+    --erreur: #b91c1c;
+}
+
+
+/* ==========================================
+   2. RÉINITIALISATION DU NAVIGATEUR
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+
+    /* Inclut les bordures et les espacements
+       internes dans les dimensions */
+    box-sizing: border-box;
+}
+
+
+/* ==========================================
+   3. STYLE GÉNÉRAL DE LA PAGE
+========================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--fond);
+    color: var(--texte);
+    line-height: 1.6;
+
+    /* Permet de garder le pied de page en bas */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ==========================================
+   4. EN-TÊTE
+========================================== */
+
+header {
+    background-color: var(--bleu);
+    color: var(--blanc);
+    padding: 24px 5%;
+    border-bottom: 4px solid var(--vert);
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: -1px;
+}
+
+header p {
+    color: #d9e2ec;
+    font-size: 15px;
+}
+
+
+/* ==========================================
+   5. CONTENU PRINCIPAL
+========================================== */
+
+main {
+    /* Limite la largeur sur les grands écrans */
+    max-width: 1200px;
+    width: 90%;
+
+    /* Centre horizontalement le contenu */
+    margin: 40px auto;
+
+    flex: 1;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: var(--bleu);
+    margin-bottom: 15px;
+}
+
+/* Première section de présentation */
+main section:first-child {
+    background-color: #e2f5ee;
+    padding: 35px;
+    border-radius: 16px;
+    border-left: 5px solid var(--vert);
+}
+
+
+/* ==========================================
+   6. FILTRE ET CHAMPS DE FORMULAIRE
+========================================== */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+select,
+input {
+    padding: 12px 16px;
+    border: 1px solid #718096;
+    border-radius: 8px;
+    background-color: var(--blanc);
+    font-size: 16px;
+    color: var(--texte);
+    max-width: 100%;
+}
+
+select {
+    cursor: pointer;
+}
+
+
+/* ==========================================
+   7. GRILLE DES ÉQUIPEMENTS
+========================================== */
+
+#liste-equipements {
+    display: grid;
+
+    /* Trois colonnes de même largeur */
+    grid-template-columns: repeat(3, 1fr);
+
+    /* Espacement entre les cartes */
+    gap: 24px;
+
+    margin-top: 25px;
+}
+
+
+/* ==========================================
+   8. CARTES DES ÉQUIPEMENTS
+   Elles seront créées avec JavaScript.
+========================================== */
+
+.carte {
+    background-color: var(--blanc);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid var(--bordure);
+
+    /* Ombre légère */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.carte h3 {
+    color: var(--bleu);
+    font-size: 21px;
+}
+
+.carte p {
+    font-size: 15px;
+}
+
+
+/* ==========================================
+   9. BOUTONS
+========================================== */
+
+button {
+    background-color: var(--vert);
+    color: var(--blanc);
+    border: none;
+    padding: 14px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Lorsque la souris passe sur le bouton */
+button:hover {
+    background-color: var(--vert-fonce);
+}
+
+.carte button {
+    margin-top: auto;
+}
+
+
+/* ==========================================
+   10. ACCESSIBILITÉ
+========================================== */
+
+/* Rend visible la navigation au clavier */
+:focus-visible {
+    outline: 3px solid #005fcc;
+    outline-offset: 4px;
+}
+
+
+/* ==========================================
+   11. MESSAGES D'ERREUR
+========================================== */
+
+#message-erreur {
+    color: var(--erreur);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+
+/* ==========================================
+   12. PIED DE PAGE
+========================================== */
+
+footer {
+    background-color: var(--bleu);
+    color: var(--blanc);
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
+
+
+/* ==========================================
+   13. RESPONSIVE DESIGN
+   Adaptation aux différentes tailles d'écran
+========================================== */
+
+/* Tablettes */
+@media (max-width: 900px) {
+
+    #liste-equipements {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Smartphones */
+@media (max-width: 600px) {
+
+    #liste-equipements {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        text-align: center;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+
+    main section:first-child {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    select,
+    input {
+        width: 100%;
+    }
+
+}

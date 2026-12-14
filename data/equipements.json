@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "nom": "Gymnase Jean-Jaurès",
+    "type": "gymnase",
+    "adresse": "14 rue Jean-Jaurès",
+    "capacite": 30,
+    "tarif_particulier": 28,
+    "tarif_association": 12,
+    "eclairage_nocturne": true
+  },
+  {
+    "id": 2,
+    "nom": "Gymnase des Lilas",
+    "type": "gymnase",
+    "adresse": "2 allée des Lilas",
+    "capacite": 24,
+    "tarif_particulier": 24,
+    "tarif_association": 10,
+    "eclairage_nocturne": true
+  },
+  {
+    "id": 3,
+    "nom": "Five du Parc A",
+    "type": "foot à 5",
+    "adresse": "Parc des sports, avenue Pasteur",
+    "capacite": 12,
+    "tarif_particulier": 60,
+    "tarif_association": 30,
+    "eclairage_nocturne": true
+  },
+  {
+    "id": 4,
+    "nom": "Five du Parc B",
+    "type": "foot à 5",
+    "adresse": "Parc des sports, avenue Pasteur",
+    "capacite": 12,
+    "tarif_particulier": 60,
+    "tarif_association": 30,
+    "eclairage_nocturne": false
+  },
+  {
+    "id": 5,
+    "nom": "Court de tennis 1",
+    "type": "tennis",
+    "adresse": "Tennis municipal, rue du Stade",
+    "capacite": 4,
+    "tarif_particulier": 15,
+    "tarif_association": 8,
+    "eclairage_nocturne": true
+  },
+  {
+    "id": 6,
+    "nom": "Court de tennis 2 (couvert)",
+    "type": "tennis",
+    "adresse": "Tennis municipal, rue du Stade",
+    "capacite": 4,
+    "tarif_particulier": 20,
+    "tarif_association": 10,
+    "eclairage_nocturne": true
+  }
+]
