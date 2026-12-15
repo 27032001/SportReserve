@@ -282,3 +282,34 @@ footer {
     }
 
 }
+
+/* Le planning défile dans sa propre zone, même sur téléphone. */
+.grille {
+    overflow: auto;
+    max-height: 55vh;
+    margin: 18px 0;
+    background: white;
+    border-radius: 12px;
+}
+table { width: 100%; text-align: center; }
+th, td { padding: 6px; min-width: 90px; }
+th { background: #102a43; color: white; position: sticky; }
+thead th { top: 0; z-index: 1; }
+th:first-child { left: 0; min-width: 58px; }
+thead th:first-child { z-index: 2; }
+td { background: #edf1f5; }
+td button { width: 100%; padding: 12px 6px; }
+td button[aria-pressed="true"] { background: #214599; }
+.carte strong { text-transform: uppercase; color: #066448; font-size: 13px; }
+form { background: white; padding: 22px; border-radius: 14px; }
+form input, form select { display: block; width: 100%; margin: 4px 0 14px; }
+#prix, #bilan:not(:empty) {
+    padding: 16px;
+    margin: 14px 0;
+    background: #d3f4e7;
+    color: #103c32;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+#message-erreur:not(:empty) { padding: 12px; background: #fff1ed; }
+button:focus-visible { outline: 3px solid #142348; outline-offset: 2px; }
